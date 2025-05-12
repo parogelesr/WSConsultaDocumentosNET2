@@ -1,0 +1,14 @@
+F:\DV-DJM\LibUtileriasCO\LibUtileriasCO\bin\Release\LibUtileriasCO.XML
+F:\DV-DJM\LibUtileriasCO\LibUtileriasCO\bin\Release\LibUtileriasCO.dll
+F:\DV-DJM\LibUtileriasCO\LibUtileriasCO\bin\Release\LibUtileriasCO.pdb
+F:\DV-DJM\LibUtileriasCO\LibUtileriasCO\obj\Release\LibUtileriasCO.csproj.AssemblyReference.cache
+F:\DV-DJM\LibUtileriasCO\LibUtileriasCO\obj\Release\LibUtileriasCO.csproj.CoreCompileInputs.cache
+F:\DV-DJM\LibUtileriasCO\LibUtileriasCO\obj\Release\LibUtileriasCO.dll
+F:\DV-DJM\LibUtileriasCO\LibUtileriasCO\obj\Release\LibUtileriasCO.pdb
+F:\DV-DJM\API SALUD\LibUtileriasCO\LibUtileriasCO\bin\Release\LibUtileriasCO.XML
+F:\DV-DJM\API SALUD\LibUtileriasCO\LibUtileriasCO\bin\Release\LibUtileriasCO.dll
+F:\DV-DJM\API SALUD\LibUtileriasCO\LibUtileriasCO\bin\Release\LibUtileriasCO.pdb
+F:\DV-DJM\API SALUD\LibUtileriasCO\LibUtileriasCO\obj\Release\LibUtileriasCO.csproj.AssemblyReference.cache
+F:\DV-DJM\API SALUD\LibUtileriasCO\LibUtileriasCO\obj\Release\LibUtileriasCO.csproj.CoreCompileInputs.cache
+F:\DV-DJM\API SALUD\LibUtileriasCO\LibUtileriasCO\obj\Release\LibUtileriasCO.dll
+F:\DV-DJM\API SALUD\LibUtileriasCO\LibUtileriasCO\obj\Release\LibUtileriasCO.pdb

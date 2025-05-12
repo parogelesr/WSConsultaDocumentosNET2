@@ -1,0 +1,6 @@
+F:\DV-DJM\WSConsultaDocumentosNET\CD_CapaEntidad\bin\Debug\CD_CapaEntidad.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CD_CapaEntidad\bin\Debug\CD_CapaEntidad.pdb
+F:\DV-DJM\WSConsultaDocumentosNET\CD_CapaEntidad\obj\Debug\CD_CapaEntidad.csproj.AssemblyReference.cache
+F:\DV-DJM\WSConsultaDocumentosNET\CD_CapaEntidad\obj\Debug\CD_CapaEntidad.csproj.CoreCompileInputs.cache
+F:\DV-DJM\WSConsultaDocumentosNET\CD_CapaEntidad\obj\Debug\CD_CapaEntidad.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CD_CapaEntidad\obj\Debug\CD_CapaEntidad.pdb

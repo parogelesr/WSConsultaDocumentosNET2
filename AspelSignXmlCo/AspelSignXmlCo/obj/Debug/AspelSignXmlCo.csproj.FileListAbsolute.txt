@@ -1,0 +1,22 @@
+E:\DV-DJM\SiesaE-Invoicing cola de correos\SiesaE-Invoicing\src\AspelSignXmlCo\AspelSignXmlCo\bin\Debug\AspelSignXmlCo.dll
+E:\DV-DJM\SiesaE-Invoicing cola de correos\SiesaE-Invoicing\src\AspelSignXmlCo\AspelSignXmlCo\bin\Debug\AspelSignXmlCo.pdb
+E:\DV-DJM\SiesaE-Invoicing cola de correos\SiesaE-Invoicing\src\AspelSignXmlCo\AspelSignXmlCo\bin\Debug\NLog.Targets.Syslog.dll
+E:\DV-DJM\SiesaE-Invoicing cola de correos\SiesaE-Invoicing\src\AspelSignXmlCo\AspelSignXmlCo\bin\Debug\NLog.Targets.Syslog.xml
+E:\DV-DJM\SiesaE-Invoicing cola de correos\SiesaE-Invoicing\src\AspelSignXmlCo\AspelSignXmlCo\obj\Debug\AspelSignXmlCo.csproj.CoreCompileInputs.cache
+E:\DV-DJM\SiesaE-Invoicing cola de correos\SiesaE-Invoicing\src\AspelSignXmlCo\AspelSignXmlCo\obj\Debug\AspelSignXmlCo.csproj.CopyComplete
+E:\DV-DJM\SiesaE-Invoicing cola de correos\SiesaE-Invoicing\src\AspelSignXmlCo\AspelSignXmlCo\obj\Debug\AspelSignXmlCo.dll
+E:\DV-DJM\SiesaE-Invoicing cola de correos\SiesaE-Invoicing\src\AspelSignXmlCo\AspelSignXmlCo\obj\Debug\AspelSignXmlCo.pdb
+F:\DV-DJM\AspelSignXmlCo\AspelSignXmlCo\bin\Debug\AspelSignXmlCo.dll
+F:\DV-DJM\AspelSignXmlCo\AspelSignXmlCo\bin\Debug\AspelSignXmlCo.pdb
+F:\DV-DJM\AspelSignXmlCo\AspelSignXmlCo\obj\Debug\AspelSignXmlCo.csproj.AssemblyReference.cache
+F:\DV-DJM\AspelSignXmlCo\AspelSignXmlCo\obj\Debug\AspelSignXmlCo.csproj.CoreCompileInputs.cache
+F:\DV-DJM\AspelSignXmlCo\AspelSignXmlCo\obj\Debug\AspelSig.FD4D3DD5.Up2Date
+F:\DV-DJM\AspelSignXmlCo\AspelSignXmlCo\obj\Debug\AspelSignXmlCo.dll
+F:\DV-DJM\AspelSignXmlCo\AspelSignXmlCo\obj\Debug\AspelSignXmlCo.pdb
+F:\DV-DJM\API SALUD\AspelSignXmlCo\AspelSignXmlCo\bin\Debug\AspelSignXmlCo.dll
+F:\DV-DJM\API SALUD\AspelSignXmlCo\AspelSignXmlCo\bin\Debug\AspelSignXmlCo.pdb
+F:\DV-DJM\API SALUD\AspelSignXmlCo\AspelSignXmlCo\obj\Debug\AspelSignXmlCo.csproj.AssemblyReference.cache
+F:\DV-DJM\API SALUD\AspelSignXmlCo\AspelSignXmlCo\obj\Debug\AspelSignXmlCo.csproj.CoreCompileInputs.cache
+F:\DV-DJM\API SALUD\AspelSignXmlCo\AspelSignXmlCo\obj\Debug\AspelSig.FD4D3DD5.Up2Date
+F:\DV-DJM\API SALUD\AspelSignXmlCo\AspelSignXmlCo\obj\Debug\AspelSignXmlCo.dll
+F:\DV-DJM\API SALUD\AspelSignXmlCo\AspelSignXmlCo\obj\Debug\AspelSignXmlCo.pdb

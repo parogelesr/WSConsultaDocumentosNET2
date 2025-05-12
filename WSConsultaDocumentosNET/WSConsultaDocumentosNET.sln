@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WSConsultaDocumentosNET", "WSConsultaDocumentosNET\WSConsultaDocumentosNET.csproj", "{303B1A71-9C4A-4B84-98CF-2DC0A4732E29}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CapaDatos", "CapaDatos\CapaDatos.csproj", "{71F549AA-FFAF-4B3B-A479-6A03109EC078}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CapaNegocio", "CapaNegocio\CapaNegocio.csproj", "{23274C35-9394-4CF7-9AC9-0EF3083CC4EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CapaEntidad", "CapaEntidad\CapaEntidad.csproj", "{0F7D6B39-F4EA-425D-BD41-3C8CAF38CF28}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibUtileriasCO", "..\LibUtileriasCO\LibUtileriasCO\LibUtileriasCO.csproj", "{9A4F7B19-B02E-4869-9770-5C3A9B557335}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspelSignXmlCo", "..\AspelSignXmlCo\AspelSignXmlCo\AspelSignXmlCo.csproj", "{A995BC26-ED7F-4992-A8F2-CE6A24B031F1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{303B1A71-9C4A-4B84-98CF-2DC0A4732E29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{303B1A71-9C4A-4B84-98CF-2DC0A4732E29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{303B1A71-9C4A-4B84-98CF-2DC0A4732E29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{303B1A71-9C4A-4B84-98CF-2DC0A4732E29}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71F549AA-FFAF-4B3B-A479-6A03109EC078}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71F549AA-FFAF-4B3B-A479-6A03109EC078}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71F549AA-FFAF-4B3B-A479-6A03109EC078}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71F549AA-FFAF-4B3B-A479-6A03109EC078}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23274C35-9394-4CF7-9AC9-0EF3083CC4EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23274C35-9394-4CF7-9AC9-0EF3083CC4EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23274C35-9394-4CF7-9AC9-0EF3083CC4EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23274C35-9394-4CF7-9AC9-0EF3083CC4EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0F7D6B39-F4EA-425D-BD41-3C8CAF38CF28}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F7D6B39-F4EA-425D-BD41-3C8CAF38CF28}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F7D6B39-F4EA-425D-BD41-3C8CAF38CF28}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F7D6B39-F4EA-425D-BD41-3C8CAF38CF28}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A4F7B19-B02E-4869-9770-5C3A9B557335}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A4F7B19-B02E-4869-9770-5C3A9B557335}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A4F7B19-B02E-4869-9770-5C3A9B557335}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A4F7B19-B02E-4869-9770-5C3A9B557335}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A995BC26-ED7F-4992-A8F2-CE6A24B031F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A995BC26-ED7F-4992-A8F2-CE6A24B031F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A995BC26-ED7F-4992-A8F2-CE6A24B031F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A995BC26-ED7F-4992-A8F2-CE6A24B031F1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5FB5667E-B902-4174-AAA6-7B16175F002F}
+	EndGlobalSection
+EndGlobal

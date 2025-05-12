@@ -1,0 +1,21 @@
+E:\DV-DJM\SiesaE-Invoicing limpio\SiesaE-Invoicing\src\LibUtileriasCO\LibUtileriasCO\bin\Debug\LibUtileriasCO.XML
+E:\DV-DJM\SiesaE-Invoicing limpio\SiesaE-Invoicing\src\LibUtileriasCO\LibUtileriasCO\bin\Debug\LibUtileriasCO.dll
+E:\DV-DJM\SiesaE-Invoicing limpio\SiesaE-Invoicing\src\LibUtileriasCO\LibUtileriasCO\bin\Debug\LibUtileriasCO.pdb
+E:\DV-DJM\SiesaE-Invoicing limpio\SiesaE-Invoicing\src\LibUtileriasCO\LibUtileriasCO\obj\Debug\LibUtileriasCO.csproj.CoreCompileInputs.cache
+E:\DV-DJM\SiesaE-Invoicing limpio\SiesaE-Invoicing\src\LibUtileriasCO\LibUtileriasCO\obj\Debug\LibUtileriasCO.dll
+E:\DV-DJM\SiesaE-Invoicing limpio\SiesaE-Invoicing\src\LibUtileriasCO\LibUtileriasCO\obj\Debug\LibUtileriasCO.pdb
+E:\DV-DJM\SiesaE-Invoicing limpio\SiesaE-Invoicing\src\LibUtileriasCO\LibUtileriasCO\obj\Debug\LibUtileriasCO.csproj.AssemblyReference.cache
+F:\DV-DJM\LibUtileriasCO\LibUtileriasCO\bin\Debug\LibUtileriasCO.XML
+F:\DV-DJM\LibUtileriasCO\LibUtileriasCO\bin\Debug\LibUtileriasCO.dll
+F:\DV-DJM\LibUtileriasCO\LibUtileriasCO\bin\Debug\LibUtileriasCO.pdb
+F:\DV-DJM\LibUtileriasCO\LibUtileriasCO\obj\Debug\LibUtileriasCO.csproj.AssemblyReference.cache
+F:\DV-DJM\LibUtileriasCO\LibUtileriasCO\obj\Debug\LibUtileriasCO.csproj.CoreCompileInputs.cache
+F:\DV-DJM\LibUtileriasCO\LibUtileriasCO\obj\Debug\LibUtileriasCO.dll
+F:\DV-DJM\LibUtileriasCO\LibUtileriasCO\obj\Debug\LibUtileriasCO.pdb
+F:\DV-DJM\API SALUD\LibUtileriasCO\LibUtileriasCO\bin\Debug\LibUtileriasCO.XML
+F:\DV-DJM\API SALUD\LibUtileriasCO\LibUtileriasCO\bin\Debug\LibUtileriasCO.dll
+F:\DV-DJM\API SALUD\LibUtileriasCO\LibUtileriasCO\bin\Debug\LibUtileriasCO.pdb
+F:\DV-DJM\API SALUD\LibUtileriasCO\LibUtileriasCO\obj\Debug\LibUtileriasCO.csproj.AssemblyReference.cache
+F:\DV-DJM\API SALUD\LibUtileriasCO\LibUtileriasCO\obj\Debug\LibUtileriasCO.csproj.CoreCompileInputs.cache
+F:\DV-DJM\API SALUD\LibUtileriasCO\LibUtileriasCO\obj\Debug\LibUtileriasCO.dll
+F:\DV-DJM\API SALUD\LibUtileriasCO\LibUtileriasCO\obj\Debug\LibUtileriasCO.pdb

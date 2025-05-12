@@ -1,0 +1,12 @@
+F:\DV-DJM\AspelSignXmlCo\AspelSignXmlCo\bin\Release\AspelSignXmlCo.dll
+F:\DV-DJM\AspelSignXmlCo\AspelSignXmlCo\bin\Release\AspelSignXmlCo.pdb
+F:\DV-DJM\AspelSignXmlCo\AspelSignXmlCo\obj\Release\AspelSignXmlCo.csproj.AssemblyReference.cache
+F:\DV-DJM\AspelSignXmlCo\AspelSignXmlCo\obj\Release\AspelSignXmlCo.csproj.CoreCompileInputs.cache
+F:\DV-DJM\AspelSignXmlCo\AspelSignXmlCo\obj\Release\AspelSignXmlCo.dll
+F:\DV-DJM\AspelSignXmlCo\AspelSignXmlCo\obj\Release\AspelSignXmlCo.pdb
+F:\DV-DJM\API SALUD\AspelSignXmlCo\AspelSignXmlCo\bin\Release\AspelSignXmlCo.dll
+F:\DV-DJM\API SALUD\AspelSignXmlCo\AspelSignXmlCo\bin\Release\AspelSignXmlCo.pdb
+F:\DV-DJM\API SALUD\AspelSignXmlCo\AspelSignXmlCo\obj\Release\AspelSignXmlCo.csproj.AssemblyReference.cache
+F:\DV-DJM\API SALUD\AspelSignXmlCo\AspelSignXmlCo\obj\Release\AspelSignXmlCo.csproj.CoreCompileInputs.cache
+F:\DV-DJM\API SALUD\AspelSignXmlCo\AspelSignXmlCo\obj\Release\AspelSignXmlCo.dll
+F:\DV-DJM\API SALUD\AspelSignXmlCo\AspelSignXmlCo\obj\Release\AspelSignXmlCo.pdb

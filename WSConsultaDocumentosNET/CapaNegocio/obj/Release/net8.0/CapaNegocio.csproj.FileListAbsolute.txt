@@ -1,0 +1,44 @@
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\CapaNegocio.deps.json
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\CapaNegocio.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\CapaNegocio.pdb
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\CapaDatos.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\CapaEntidad.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\CapaDatos.pdb
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\CapaEntidad.pdb
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNegocio.csproj.AssemblyReference.cache
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNegocio.GeneratedMSBuildEditorConfig.editorconfig
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNegocio.AssemblyInfoInputs.cache
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNegocio.AssemblyInfo.cs
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNegocio.csproj.CoreCompileInputs.cache
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNego.81B9D119.Up2Date
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNegocio.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\refint\CapaNegocio.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNegocio.pdb
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\ref\CapaNegocio.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\AspelSignXmlCo.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\LibUtileriasCO.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\AspelSignXmlCo.pdb
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\LibUtileriasCO.pdb
+F:\DV-DJM\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\LibUtileriasCO.xml
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\CapaNegocio.deps.json
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\CapaNegocio.dll
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\CapaNegocio.pdb
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\AspelSignXmlCo.dll
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\CapaDatos.dll
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\CapaEntidad.dll
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\LibUtileriasCO.dll
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\AspelSignXmlCo.pdb
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\LibUtileriasCO.pdb
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\LibUtileriasCO.xml
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\CapaDatos.pdb
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\bin\Release\net8.0\CapaEntidad.pdb
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNegocio.csproj.AssemblyReference.cache
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNegocio.GeneratedMSBuildEditorConfig.editorconfig
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNegocio.AssemblyInfoInputs.cache
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNegocio.AssemblyInfo.cs
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNegocio.csproj.CoreCompileInputs.cache
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNego.81B9D119.Up2Date
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNegocio.dll
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\refint\CapaNegocio.dll
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\CapaNegocio.pdb
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaNegocio\obj\Release\net8.0\ref\CapaNegocio.dll
