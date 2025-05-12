@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "Service.Controllers.DocumentoController",
+    "Method": "Obtener",
+    "RelativePath": "Documento/obtener",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "peticion",
+        "Type": "CD_CapaEntidad.Peticion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Service.Controllers.DocumentoController",
+    "Method": "GetRest",
+    "RelativePath": "Documento/rest",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

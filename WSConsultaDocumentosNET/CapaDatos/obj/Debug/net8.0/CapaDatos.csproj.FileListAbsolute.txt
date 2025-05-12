@@ -1,0 +1,30 @@
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\bin\Debug\net8.0\CapaDatos.deps.json
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\bin\Debug\net8.0\CapaDatos.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\bin\Debug\net8.0\CapaDatos.pdb
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.GeneratedMSBuildEditorConfig.editorconfig
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.AssemblyInfoInputs.cache
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.AssemblyInfo.cs
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.csproj.CoreCompileInputs.cache
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\refint\CapaDatos.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.pdb
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\ref\CapaDatos.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.csproj.AssemblyReference.cache
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\bin\Debug\net8.0\CapaEntidad.dll
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\bin\Debug\net8.0\CapaEntidad.pdb
+F:\DV-DJM\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.csproj.Up2Date
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\bin\Debug\net8.0\CapaDatos.deps.json
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\bin\Debug\net8.0\CapaDatos.dll
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\bin\Debug\net8.0\CapaDatos.pdb
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\bin\Debug\net8.0\CapaEntidad.dll
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\bin\Debug\net8.0\CapaEntidad.pdb
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.csproj.AssemblyReference.cache
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.GeneratedMSBuildEditorConfig.editorconfig
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.AssemblyInfoInputs.cache
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.AssemblyInfo.cs
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.csproj.CoreCompileInputs.cache
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.csproj.Up2Date
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.dll
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\refint\CapaDatos.dll
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\CapaDatos.pdb
+F:\DV-DJM\API SALUD\WSConsultaDocumentosNET\CapaDatos\obj\Debug\net8.0\ref\CapaDatos.dll

@@ -1,0 +1,417 @@
+{
+  "format": 1,
+  "restore": {
+    "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\WSConsultaDocumentosNET\\WSConsultaDocumentosNET.csproj": {}
+  },
+  "projects": {
+    "F:\\DV-DJM\\API SALUD\\AspelSignXmlCo\\AspelSignXmlCo\\AspelSignXmlCo.csproj": {
+      "restore": {
+        "projectUniqueName": "F:\\DV-DJM\\API SALUD\\AspelSignXmlCo\\AspelSignXmlCo\\AspelSignXmlCo.csproj",
+        "projectName": "AspelSignXmlCo",
+        "projectPath": "F:\\DV-DJM\\API SALUD\\AspelSignXmlCo\\AspelSignXmlCo\\AspelSignXmlCo.csproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "F:\\DV-DJM\\API SALUD\\LibUtileriasCO\\LibUtileriasCO\\LibUtileriasCO.csproj": {
+      "restore": {
+        "projectUniqueName": "F:\\DV-DJM\\API SALUD\\LibUtileriasCO\\LibUtileriasCO\\LibUtileriasCO.csproj",
+        "projectName": "LibUtileriasCO",
+        "projectPath": "F:\\DV-DJM\\API SALUD\\LibUtileriasCO\\LibUtileriasCO\\LibUtileriasCO.csproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaDatos\\CapaDatos.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaDatos\\CapaDatos.csproj",
+        "projectName": "CapaDatos",
+        "projectPath": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaDatos\\CapaDatos.csproj",
+        "packagesPath": "C:\\Users\\administrator.SIESA-SDE\\.nuget\\packages\\",
+        "outputPath": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaDatos\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "E:\\Apps\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\administrator.SIESA-SDE\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaEntidad\\CapaEntidad.csproj": {
+                "projectPath": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaEntidad\\CapaEntidad.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[6.0.1, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[9.0.2, )"
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[9.0.2, )"
+            },
+            "System.Configuration.ConfigurationManager": {
+              "target": "Package",
+              "version": "[9.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaEntidad\\CapaEntidad.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaEntidad\\CapaEntidad.csproj",
+        "projectName": "CapaEntidad",
+        "projectPath": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaEntidad\\CapaEntidad.csproj",
+        "packagesPath": "C:\\Users\\administrator.SIESA-SDE\\.nuget\\packages\\",
+        "outputPath": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaEntidad\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "E:\\Apps\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\administrator.SIESA-SDE\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaNegocio\\CapaNegocio.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaNegocio\\CapaNegocio.csproj",
+        "projectName": "CapaNegocio",
+        "projectPath": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaNegocio\\CapaNegocio.csproj",
+        "packagesPath": "C:\\Users\\administrator.SIESA-SDE\\.nuget\\packages\\",
+        "outputPath": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaNegocio\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "E:\\Apps\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\administrator.SIESA-SDE\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "F:\\DV-DJM\\API SALUD\\AspelSignXmlCo\\AspelSignXmlCo\\AspelSignXmlCo.csproj": {
+                "projectPath": "F:\\DV-DJM\\API SALUD\\AspelSignXmlCo\\AspelSignXmlCo\\AspelSignXmlCo.csproj"
+              },
+              "F:\\DV-DJM\\API SALUD\\LibUtileriasCO\\LibUtileriasCO\\LibUtileriasCO.csproj": {
+                "projectPath": "F:\\DV-DJM\\API SALUD\\LibUtileriasCO\\LibUtileriasCO\\LibUtileriasCO.csproj"
+              },
+              "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaDatos\\CapaDatos.csproj": {
+                "projectPath": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaDatos\\CapaDatos.csproj"
+              },
+              "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaEntidad\\CapaEntidad.csproj": {
+                "projectPath": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaEntidad\\CapaEntidad.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AWSSDK.Core": {
+              "target": "Package",
+              "version": "[3.7.402.5, )"
+            },
+            "AWSSDK.S3": {
+              "target": "Package",
+              "version": "[3.7.415.4, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[9.0.2, )"
+            },
+            "Microsoft.Extensions.Configuration.Binder": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            },
+            "System.Runtime.Caching": {
+              "target": "Package",
+              "version": "[9.0.3, )"
+            },
+            "System.ServiceModel.Duplex": {
+              "target": "Package",
+              "version": "[6.0.*, )"
+            },
+            "System.ServiceModel.Federation": {
+              "target": "Package",
+              "version": "[6.0.*, )"
+            },
+            "System.ServiceModel.Http": {
+              "target": "Package",
+              "version": "[6.0.*, )"
+            },
+            "System.ServiceModel.NetTcp": {
+              "target": "Package",
+              "version": "[6.0.*, )"
+            },
+            "System.ServiceModel.Security": {
+              "target": "Package",
+              "version": "[6.0.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\WSConsultaDocumentosNET\\WSConsultaDocumentosNET.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\WSConsultaDocumentosNET\\WSConsultaDocumentosNET.csproj",
+        "projectName": "WSConsultaDocumentosNET",
+        "projectPath": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\WSConsultaDocumentosNET\\WSConsultaDocumentosNET.csproj",
+        "packagesPath": "C:\\Users\\administrator.SIESA-SDE\\.nuget\\packages\\",
+        "outputPath": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\WSConsultaDocumentosNET\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "E:\\Apps\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\administrator.SIESA-SDE\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaEntidad\\CapaEntidad.csproj": {
+                "projectPath": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaEntidad\\CapaEntidad.csproj"
+              },
+              "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaNegocio\\CapaNegocio.csproj": {
+                "projectPath": "F:\\DV-DJM\\API SALUD\\WSConsultaDocumentosNET\\CapaNegocio\\CapaNegocio.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AWSSDK.Extensions.NETCore.Setup": {
+              "target": "Package",
+              "version": "[3.7.400, )"
+            },
+            "Microsoft.AspNet.Mvc": {
+              "target": "Package",
+              "version": "[5.2.9, )"
+            },
+            "Microsoft.VisualStudio.Azure.Containers.Tools.Targets": {
+              "target": "Package",
+              "version": "[1.21.2, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[8.1.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
