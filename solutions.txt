@@ -1,1 +1,1 @@
-﻿WSTrazabilidadEventosCorreo/WSTrazabilidadEventosCorreo.sln
+﻿WSConsultaDocumentosNET/WSConsultaDocumentosNET.sln
