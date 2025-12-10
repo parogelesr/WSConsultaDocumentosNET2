@@ -4,7 +4,7 @@ name: PR-Validation-$(Date:yyyyMMdd)$(Rev:.r)
 pr:
   branches:
     include:
-      - develop       # Se ejecuta solo para PR cuyo target es 'develop'
+      - Desarrollo       # Se ejecuta solo para PR cuyo target es 'develop'
       # - main        # Puedes agregar más ramas si quieres
 
 # Opcional: si no quieres que se ejecute en pushes normales
