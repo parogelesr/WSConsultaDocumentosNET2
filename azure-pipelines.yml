@@ -9,7 +9,7 @@ pr:
 trigger: none
 
 pool:
-  vmImage: 'SonarQB-VM'
+  name: 'SonarQB-VM'
 
 variables:
   sonarProjectKey: '$(Build.Repository.Name)'
