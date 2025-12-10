@@ -1,39 +1,65 @@
 # azure-pipelines.yml
-name: PR-Validation-$(Date:yyyyMMdd)$(Rev:.r)
+name: PR-Validation-Sonar-$(Date:yyyyMMdd)$(Rev:.r)
 
 pr:
   branches:
     include:
-      - Desarrollo       # Se ejecuta solo para PR cuyo target es 'develop'
-      # - main        # Puedes agregar más ramas si quieres
+      - Desarrollo
 
-# Opcional: si no quieres que se ejecute en pushes normales
 trigger: none
 
 pool:
   vmImage: 'windows-latest'
 
 variables:
-  buildConfiguration: 'Release'
+  sonarProjectKey: '$(Build.Repository.Name)'
+  sonarProjectName: '$(Build.Repository.Name)'
+  sonarProjectVersion: '$(Build.SourceBranchName)'
 
 steps:
-  - task: DotNetCoreCLI@2
-    displayName: 'Restaurar paquetes'
-    inputs:
-      command: 'restore'
-      projects: '**/*.sln'
+  # 1. Preparar análisis SonarQube
+- task: SonarQubePrepare@8
+  displayName: 'Preparar análisis SonarQube'
+  inputs:
+    SonarQube: 'SonarQB Conexion'
+    scannerMode: 'dotnet'
+    configMode: 'manual'
+    projectKey: '$(sonarProjectKey)'
+    projectName: '$(sonarProjectName)'
+    projectVersion: '$(sonarProjectVersion)'
+    extraProperties: |
+      sonar.scm.exclusions.disabled=true
 
-  - task: DotNetCoreCLI@2
-    displayName: 'Compilar'
-    inputs:
-      command: 'build'
-      projects: '**/*.sln'
-      arguments: '--configuration $(buildConfiguration)'
+  # 2. Restore
+- task: DotNetCoreCLI@2
+  displayName: 'Restaurar paquetes'
+  inputs:
+    command: 'restore'
+    projects: '**/*.sln'
 
-  - task: DotNetCoreCLI@2
-    displayName: 'Ejecutar tests'
-    inputs:
+  # 3. Build
+- task: DotNetCoreCLI@2
+  displayName: 'Compilar solución'
+  inputs:
+    command: 'build'
+    projects: '**/*.sln'
+    arguments: '--configuration $(buildConfiguration)'
+
+  # 4. Tests
+- task: DotNetCoreCLI@2
+  displayName: 'Ejecutar tests'
+  inputs:
       command: 'test'
       projects: '**/*Tests/*.csproj'
-      arguments: '--configuration $(buildConfiguration) --collect "Code Coverage"'
+      arguments: '--configuration $(buildConfiguration)'
       publishTestResults: true
+
+  # 5. Ejecutar análisis
+- task: SonarQubeAnalyze@8
+  displayName: 'Ejecutar análisis SonarQube'
+
+  # 6. Publicar Quality Gate
+- task: SonarQubePublish@8
+  displayName: 'Publicar resultado Quality Gate'
+  inputs:
+    pollingTimeoutSec: '300'
