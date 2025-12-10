@@ -9,7 +9,7 @@ pr:
 trigger: none
 
 pool:
-  vmImage: 'windows-latest'
+  vmImage: 'gente-Dev'
 
 variables:
   sonarProjectKey: '$(Build.Repository.Name)'
